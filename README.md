@@ -7,12 +7,14 @@ Aquí se publican sus versiones; el código no está en este repositorio.
 
 ## Instalar
 
-1. Descarga `Mardaun-‹versión›.zip` desde [Releases](../../releases/latest) y ábrelo.
-2. Mueve **Mardaun** a la carpeta **Aplicaciones**. Hazlo antes de abrirlo,
-   para que después pueda actualizarse solo.
-3. Ábrelo. Como Mardaun no está firmado con un certificado de Apple, macOS lo impide
+1. Descarga `Mardaun-‹versión›.zip` desde [Releases](../../releases/latest).
+2. **Descomprímelo** con doble clic en el archivo, en la carpeta Descargas. Aparece la
+   app **Mardaun** junto al `.zip`. Safari a veces ya lo descomprime al descargarlo.
+3. Arrastra la app **Mardaun**, no el `.zip`, a la carpeta **Aplicaciones**. Hazlo antes
+   de abrirla, para que después pueda actualizarse sola.
+4. Ábrela desde Aplicaciones. Como Mardaun no está firmado con un certificado de Apple, macOS lo impide
    la primera vez y dice «No se abrió “Mardaun”». Pulsa **Listo**, no «Mover al basurero».
-4. Ve a **Ajustes del Sistema › Privacidad y seguridad**, baja hasta el aviso sobre
+5. Ve a **Ajustes del Sistema › Privacidad y seguridad**, baja hasta el aviso sobre
    Mardaun y pulsa **Abrir igualmente**.
 
 ## Actualizar
